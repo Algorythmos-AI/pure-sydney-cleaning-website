@@ -170,8 +170,8 @@ export const ServiceDetail: React.FC = () => {
                 <Button fullWidth size="lg">Request a Quote</Button>
               </Link>
               <div className="mt-4 text-center">
-                <a href={`tel:0291234567`} className="block w-full text-center py-2 text-brand-primary font-medium hover:underline mb-4">
-                  Or Call 02 9123 4567
+                <a href={`tel:+61450330846`} className="block w-full text-center py-2 text-brand-primary font-medium hover:underline mb-4">
+                  Or Call +61 450 330 846
                 </a>
                 <Link to="/services" className="inline-flex items-center justify-center px-6 py-3 border border-gray-200 rounded-lg text-gray-600 hover:bg-brand-light hover:text-brand-primary w-full transition-colors font-medium">
                   Explore Other Services

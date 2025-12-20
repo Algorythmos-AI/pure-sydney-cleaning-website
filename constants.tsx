@@ -1,7 +1,7 @@
 import { Sparkles, Home, Building2, Key, Truck, ShieldCheck, Clock, CheckCircle, CalendarCheck, Smile, Star, Droplets, Thermometer, Wind } from "lucide-react";
 import { ServiceData, Testimonial, FaqItem, SuburbRegion, ServiceAddOn } from "./types";
 
-export const CONTACT_PHONE = "02 9123 4567";
+export const CONTACT_PHONE = "+61 450 330 846";
 export const CONTACT_EMAIL = "hello@puresydneycleaning.com.au";
 
 export const COMMON_ADDONS: ServiceAddOn[] = [
@@ -21,10 +21,10 @@ export const SERVICES: ServiceData[] = [
     fullDescription: "There’s nothing better than walking into a freshly cleaned home. Our Regular House Cleaning service is designed to give you back your weekends. We focus on maintaining a high standard of hygiene and presentation, so you can relax. Regular cleaning prevents the build-up of dust and allergens, creating a healthier environment for your family.",
     whoIsThisFor: "Perfect for busy professionals, families, and anyone who wants to reclaim their free time from household chores.",
     benefits: [
-        "Recover 10+ hours of free time every month",
-        "Consistent, hotel-grade cleanliness",
-        "Reduced allergens and dust",
-        "Same trusted cleaner every visit (where possible)"
+      "Recover 10+ hours of free time every month",
+      "Consistent, hotel-grade cleanliness",
+      "Reduced allergens and dust",
+      "Same trusted cleaner every visit (where possible)"
     ],
     features: [
       "Dusting all surfaces and skirting boards",
@@ -253,19 +253,19 @@ export const SERVICE_AREAS: SuburbRegion[] = [
 ];
 
 export const HOW_IT_WORKS_STEPS = [
-    { 
-        title: "1. Instant Quote", 
-        desc: "Jump online, pick your service, and select a time that suits you. It takes less than 60 seconds.", 
-        icon: CalendarCheck 
-    },
-    { 
-        title: "2. The Magic Happens", 
-        desc: "Our police-checked, fully insured team arrives with all the gear to make your place shine.", 
-        icon: Sparkles 
-    },
-    { 
-        title: "3. Enjoy Your Time", 
-        desc: "Walk in to that fresh-clean feeling. Put your feet up, you've earned it.", 
-        icon: Smile 
-    }
+  {
+    title: "1. Instant Quote",
+    desc: "Jump online, pick your service, and select a time that suits you. It takes less than 60 seconds.",
+    icon: CalendarCheck
+  },
+  {
+    title: "2. The Magic Happens",
+    desc: "Our police-checked, fully insured team arrives with all the gear to make your place shine.",
+    icon: Sparkles
+  },
+  {
+    title: "3. Enjoy Your Time",
+    desc: "Walk in to that fresh-clean feeling. Put your feet up, you've earned it.",
+    icon: Smile
+  }
 ];

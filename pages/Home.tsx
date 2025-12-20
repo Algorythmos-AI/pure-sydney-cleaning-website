@@ -154,8 +154,8 @@ export const Home: React.FC = () => {
             <Link to="/contact">
               <Button size="lg" variant="primary">Get a Free Quote</Button>
             </Link>
-            <a href="tel:0291234567">
-              <Button size="lg" variant="outline" className="border-brand-light text-brand-light hover:bg-brand-light/10">Call 02 9123 4567</Button>
+            <a href="tel:+61450330846">
+              <Button size="lg" variant="outline" className="border-brand-light text-brand-light hover:bg-brand-light/10">Call +61 450 330 846</Button>
             </a>
           </div>
         </div>

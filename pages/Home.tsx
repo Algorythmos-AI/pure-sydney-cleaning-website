@@ -39,7 +39,7 @@ export const Home: React.FC = () => {
             <div className="relative">
               <div className="aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl border-4 border-white transform hover:scale-[1.01] transition-transform duration-500">
                 <img
-                  src="https://picsum.photos/seed/clean1/800/600"
+                  src="/hero-cleaning.jpg"
                   alt="Sparkling clean living room in Sydney"
                   className="w-full h-full object-cover"
                 />

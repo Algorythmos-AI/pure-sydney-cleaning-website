@@ -134,7 +134,7 @@ export const QuoteForm: React.FC = () => {
     return (
       <div className="bg-white p-10 rounded-2xl border border-gray-100 shadow-xl text-center">
         <div className="w-20 h-20 bg-green-50 rounded-full flex items-center justify-center mx-auto mb-6">
-             <CheckCircle className="w-10 h-10 text-brand-green" />
+             <CheckCircle className="w-10 h-10 text-brand-primary" />
         </div>
         <h3 className="text-3xl font-bold text-brand-secondary mb-4">Request Received!</h3>
         <p className="text-gray-600 mb-6 max-w-md mx-auto">

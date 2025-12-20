@@ -7,7 +7,7 @@ import { REVIEWS } from '../constants';
 export const Reviews: React.FC = () => {
   return (
     <div className="bg-white">
-      <div className="bg-brand-secondary py-20 text-center px-4 text-white">
+      <div className="bg-brand-dark py-20 text-center px-4 text-white">
         <h1 className="text-4xl font-bold mb-4">Client Love</h1>
         <p className="text-xl text-gray-300 max-w-2xl mx-auto">Don't just take our word for it. Here is what Sydney locals are saying about us.</p>
       </div>
@@ -19,7 +19,7 @@ export const Reviews: React.FC = () => {
                 <Quote className="absolute top-8 right-8 w-12 h-12 text-brand-light opacity-50" />
                 <div className="flex gap-1 mb-6">
                   {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-5 h-5 text-brand-sand fill-brand-sand" />
+                    <Star key={i} className="w-5 h-5 text-brand-accent fill-brand-accent" />
                   ))}
                 </div>
                 <p className="text-brand-secondary text-lg mb-8 italic leading-relaxed">"{review.text}"</p>

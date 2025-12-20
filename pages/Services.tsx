@@ -10,8 +10,8 @@ export const Services: React.FC = () => {
       {/* 1. Hero Section */}
       <section className="relative bg-brand-light py-20 lg:py-28 overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-          <h1 className="text-4xl lg:text-5xl font-bold text-brand-secondary mb-6">
-            Professional Cleaning Services <br className="hidden md:block"/> Across <span className="text-brand-primary">Sydney</span>
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-secondary mb-6">
+            Professional Cleaning Services <br className="hidden md:block" /> Across <span className="text-brand-primary">Sydney</span>
           </h1>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto mb-10">
             From weekly maintenance to end-of-lease deep cleans, we have a tailored package to suit your home and schedule. Reliable, insured, and thorough.
@@ -45,7 +45,7 @@ export const Services: React.FC = () => {
               <div key={service.id} className="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 hover:shadow-md transition-shadow flex flex-col">
                 <div className="flex items-center gap-4 mb-6">
                   <div className="w-14 h-14 bg-brand-light rounded-xl flex items-center justify-center">
-                    <service.icon className="w-7 h-7 text-brand-green" />
+                    <service.icon className="w-7 h-7 text-brand-primary" />
                   </div>
                   <div>
                     <h3 className="text-2xl font-bold text-brand-secondary">{service.title}</h3>
@@ -58,7 +58,7 @@ export const Services: React.FC = () => {
                   <ul className="space-y-2">
                     {service.features.slice(0, 4).map((feature, idx) => (
                       <li key={idx} className="flex items-start text-sm text-gray-700">
-                        <CheckCircle className="w-4 h-4 text-brand-green mt-0.5 mr-2 shrink-0" />
+                        <CheckCircle className="w-4 h-4 text-brand-primary mt-0.5 mr-2 shrink-0" />
                         {feature}
                       </li>
                     ))}
@@ -135,14 +135,14 @@ export const Services: React.FC = () => {
           <div className="grid md:grid-cols-3 gap-12">
             {HOW_IT_WORKS_STEPS.map((step, idx) => (
               <div key={idx} className="relative">
-                 <div className="w-20 h-20 bg-brand-light rounded-full flex items-center justify-center mx-auto mb-6 z-10 relative">
-                    <step.icon className="w-8 h-8 text-brand-primary" />
-                 </div>
-                 <h3 className="text-xl font-bold text-brand-secondary mb-2">{step.title}</h3>
-                 <p className="text-gray-600">{step.desc}</p>
-                 {idx < 2 && (
-                    <div className="hidden md:block absolute top-10 left-1/2 w-full h-0.5 bg-gray-100 -z-0 transform translate-x-1/2"></div>
-                 )}
+                <div className="w-20 h-20 bg-brand-light rounded-full flex items-center justify-center mx-auto mb-6 z-10 relative">
+                  <step.icon className="w-8 h-8 text-brand-primary" />
+                </div>
+                <h3 className="text-xl font-bold text-brand-secondary mb-2">{step.title}</h3>
+                <p className="text-gray-600">{step.desc}</p>
+                {idx < 2 && (
+                  <div className="hidden md:block absolute top-10 left-1/2 w-full h-0.5 bg-gray-100 -z-0 transform translate-x-1/2"></div>
+                )}
               </div>
             ))}
           </div>
@@ -151,18 +151,18 @@ export const Services: React.FC = () => {
 
       {/* 7. Strong CTA */}
       <section className="bg-brand-light py-20">
-         <div className="max-w-4xl mx-auto px-4 text-center">
-            <h2 className="text-3xl font-bold text-brand-secondary mb-6">Ready to reclaim your weekends?</h2>
-            <p className="text-xl text-gray-600 mb-10">Get a custom quote in under 60 seconds and experience the Pure Sydney difference.</p>
-            <div className="flex flex-col sm:flex-row justify-center gap-4">
-               <Link to="/contact">
-                  <Button size="lg" className="w-full sm:w-auto">Request a Free Quote</Button>
-               </Link>
-               <a href={`tel:${CONTACT_PHONE.replace(/\s/g, '')}`}>
-                  <Button variant="secondary" size="lg" className="w-full sm:w-auto">Call {CONTACT_PHONE}</Button>
-               </a>
-            </div>
-         </div>
+        <div className="max-w-4xl mx-auto px-4 text-center">
+          <h2 className="text-3xl font-bold text-brand-secondary mb-6">Ready to reclaim your weekends?</h2>
+          <p className="text-xl text-gray-600 mb-10">Get a custom quote in under 60 seconds and experience the Pure Sydney difference.</p>
+          <div className="flex flex-col sm:flex-row justify-center gap-4">
+            <Link to="/contact">
+              <Button size="lg" className="w-full sm:w-auto">Request a Free Quote</Button>
+            </Link>
+            <a href={`tel:${CONTACT_PHONE.replace(/\s/g, '')}`}>
+              <Button variant="secondary" size="lg" className="w-full sm:w-auto">Call {CONTACT_PHONE}</Button>
+            </a>
+          </div>
+        </div>
       </section>
     </div>
   );

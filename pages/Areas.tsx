@@ -33,7 +33,7 @@ export const Areas: React.FC = () => {
             ))}
         </div>
 
-        <div className="mt-20 bg-brand-secondary rounded-2xl p-10 text-center text-white">
+        <div className="mt-20 bg-brand-dark rounded-2xl p-10 text-center text-white">
             <h2 className="text-2xl font-bold mb-4">Don't see your suburb?</h2>
             <p className="mb-8 text-gray-300 max-w-lg mx-auto">We are constantly expanding our team. Contact us to check if we have a cleaner available in your area.</p>
             <Link to="/contact">

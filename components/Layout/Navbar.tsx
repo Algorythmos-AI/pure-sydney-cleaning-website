@@ -26,8 +26,13 @@ export const Navbar: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-20 items-center">
           {/* Logo */}
-          <Link to="/" className="flex items-center">
-            <span className="text-2xl font-bold text-brand-secondary tracking-tight">
+          <Link to="/" className="flex items-center gap-3">
+            <img 
+              src="/logo.jpg" 
+              alt="Pure Sydney Cleaning Logo" 
+              className="h-10 sm:h-12 w-auto object-contain rounded-sm"
+            />
+            <span className="text-xl sm:text-2xl font-bold text-brand-secondary tracking-tight hidden sm:block">
               Pure<span className="text-brand-primary">Sydney</span>
             </span>
           </Link>

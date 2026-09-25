@@ -1,4 +1,16 @@
-# Pure Sydney Cleaning
+# Pure Sydney Cleaning — website
+
+Services, pricing and quote requests for Pure Sydney Cleaning.
+
+| | |
+|---|---|
+| **Status** | Live · maintenance only (no active development) |
+| **Owner** | [@Algorythmos-AI/maintainers](https://github.com/orgs/Algorythmos-AI/teams/maintainers) |
+| **Runs at** | <https://www.puresydneycleaning.com.au> (Vercel project `pure-sydney-cleaning`, deploys from `main`) |
+| **Run locally** | `npm ci && npm run dev` |
+| **Context** | [Org repository map](https://github.com/Algorythmos-AI/.github-private/blob/main/profile/README.md#repository-map) · [Glossary](https://github.com/Algorythmos-AI/.github-private/blob/main/docs/glossary.md) |
+
+---
 
 Professional website for Pure Sydney Cleaning—a Sydney-based cleaning company featuring service details, pricing, and quote generation.
 

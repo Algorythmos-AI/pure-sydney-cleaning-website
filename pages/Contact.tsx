@@ -2,7 +2,7 @@ import React from 'react';
 import { QuoteForm } from '../components/Forms/QuoteForm';
 import { MobileQuoteForm } from '../components/Forms/MobileQuoteForm';
 import { Phone, Mail, MapPin } from 'lucide-react';
-import { CONTACT_PHONE, CONTACT_EMAIL, SERVICE_AREAS } from '../constants';
+import { CONTACT_PHONE, CONTACT_PHONE_TEL, CONTACT_EMAIL, SERVICE_AREAS } from '../constants';
 
 export const Contact: React.FC = () => {
   return (
@@ -19,7 +19,7 @@ export const Contact: React.FC = () => {
             <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
               <h3 className="font-bold text-lg mb-4 text-brand-secondary">Contact Details</h3>
               <div className="space-y-4">
-                <a href={`tel:${CONTACT_PHONE.replace(/\s/g, '')}`} className="flex items-center text-gray-600 hover:text-brand-primary transition-colors">
+                <a href={`tel:${CONTACT_PHONE_TEL}`} className="flex items-center text-gray-600 hover:text-brand-primary transition-colors">
                   <Phone className="w-5 h-5 mr-3 text-brand-primary" />
                   {CONTACT_PHONE}
                 </a>

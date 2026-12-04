@@ -1,7 +1,11 @@
 import { Sparkles, Home, Building2, Key, Truck, ShieldCheck, Clock, CheckCircle, CalendarCheck, Smile, Star, Droplets, Thermometer, Wind } from "lucide-react";
 import { ServiceData, Testimonial, FaqItem, SuburbRegion, ServiceAddOn } from "./types";
 
-export const CONTACT_PHONE = "+61 450 330 846";
+export const CONTACT_PHONE = "0406 855 420";
+export const CONTACT_PHONE_TEL = "+61406855420";
+export const LEGAL_NAME = "Pure Sydney Cleaning Pty Ltd";
+export const COMPANY_ACN = "704 718 123";
+export const COMPANY_ABN = "33 704 718 123";
 export const CONTACT_EMAIL = "hello@puresydneycleaning.com.au";
 
 export const COMMON_ADDONS: ServiceAddOn[] = [

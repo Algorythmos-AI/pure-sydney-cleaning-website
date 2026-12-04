@@ -1,13 +1,13 @@
 import React from 'react';
 import { Phone, CalendarCheck } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { CONTACT_PHONE } from '../../constants';
+import { CONTACT_PHONE, CONTACT_PHONE_TEL } from '../../constants';
 
 export const StickyMobileCTA: React.FC = () => {
   return (
     <div className="md:hidden fixed bottom-0 left-0 right-0 bg-brand-dark border-t border-brand-dark p-4 pb-6 z-50 shadow-[0_-4px_12px_rgba(0,0,0,0.2)] flex gap-3">
       <a
-        href={`tel:${CONTACT_PHONE.replace(/\s/g, '')}`}
+        href={`tel:${CONTACT_PHONE_TEL}`}
         className="flex-1 flex items-center justify-center bg-brand-secondary/90 text-white py-3.5 px-4 rounded-xl font-medium text-sm active:bg-brand-secondary transition-colors border border-transparent shadow-sm backdrop-blur-sm"
       >
         <Phone className="w-4 h-4 mr-2" />

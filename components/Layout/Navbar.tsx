@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, Phone } from 'lucide-react';
 import { Button } from '../ui/Button';
-import { CONTACT_PHONE } from '../../constants';
+import { CONTACT_PHONE, CONTACT_PHONE_TEL } from '../../constants';
 
 export const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -53,7 +53,7 @@ export const Navbar: React.FC = () => {
               </Link>
             ))}
             <div className="flex items-center space-x-4 ml-4">
-               <a href={`tel:${CONTACT_PHONE.replace(/\s/g, '')}`} className="flex items-center text-brand-secondary font-medium hover:text-brand-primary">
+               <a href={`tel:${CONTACT_PHONE_TEL}`} className="flex items-center text-brand-secondary font-medium hover:text-brand-primary">
                   <Phone className="w-4 h-4 mr-2" />
                   {CONTACT_PHONE}
                </a>
@@ -91,7 +91,7 @@ export const Navbar: React.FC = () => {
               </Link>
             ))}
             <div className="pt-4 space-y-3">
-              <a href={`tel:${CONTACT_PHONE.replace(/\s/g, '')}`} className="block w-full text-center py-3 border border-gray-200 rounded-lg text-brand-secondary font-medium">
+              <a href={`tel:${CONTACT_PHONE_TEL}`} className="block w-full text-center py-3 border border-gray-200 rounded-lg text-brand-secondary font-medium">
                 Call {CONTACT_PHONE}
               </a>
               <Link to="/contact" onClick={() => setIsOpen(false)} className="block">

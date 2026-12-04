@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Facebook, Instagram, ShieldCheck, MapPin } from 'lucide-react';
-import { SERVICES, CONTACT_EMAIL, CONTACT_PHONE } from '../../constants';
+import { SERVICES, CONTACT_EMAIL, CONTACT_PHONE, CONTACT_PHONE_TEL, LEGAL_NAME, COMPANY_ACN, COMPANY_ABN } from '../../constants';
 import { Button } from '../ui/Button';
 
 export const Footer: React.FC = () => {
@@ -53,7 +53,7 @@ export const Footer: React.FC = () => {
             <h3 className="text-lg font-semibold mt-8 mb-4">Contact</h3>
             <ul className="space-y-2 text-sm text-gray-400">
               <li>
-                <a href={`tel:${CONTACT_PHONE.replace(/\s/g, '')}`} className="hover:text-white transition-colors">
+                <a href={`tel:${CONTACT_PHONE_TEL}`} className="hover:text-white transition-colors">
                   {CONTACT_PHONE}
                 </a>
               </li>
@@ -89,8 +89,11 @@ export const Footer: React.FC = () => {
 
         </div>
 
-        <div className="border-t border-gray-800 mt-16 pt-8 text-center text-sm text-gray-500">
-          <p>© {new Date().getFullYear()} Pure Sydney Cleaning. All rights reserved.</p>
+        <div className="border-t border-gray-800 mt-16 pt-8 text-center text-sm text-gray-500 space-y-2">
+          <p>© {new Date().getFullYear()} {LEGAL_NAME}. All rights reserved.</p>
+          <p className="text-xs text-gray-600">
+            ACN {COMPANY_ACN} <span className="mx-2" aria-hidden="true">·</span> ABN {COMPANY_ABN}
+          </p>
         </div>
       </div>
     </footer>

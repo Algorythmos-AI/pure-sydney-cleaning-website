@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { CheckCircle, Shield, Clock, ThumbsUp, ArrowRight } from 'lucide-react';
 import { Button } from '../components/ui/Button';
-import { SERVICES, COMMON_ADDONS, HOW_IT_WORKS_STEPS, CONTACT_PHONE } from '../constants';
+import { SERVICES, COMMON_ADDONS, HOW_IT_WORKS_STEPS, CONTACT_PHONE, CONTACT_PHONE_TEL } from '../constants';
 
 export const Services: React.FC = () => {
   return (
@@ -20,7 +20,7 @@ export const Services: React.FC = () => {
             <Link to="/contact">
               <Button size="lg">Get a Free Quote</Button>
             </Link>
-            <a href={`tel:${CONTACT_PHONE.replace(/\s/g, '')}`}>
+            <a href={`tel:${CONTACT_PHONE_TEL}`}>
               <Button variant="secondary" size="lg">Call {CONTACT_PHONE}</Button>
             </a>
           </div>
@@ -158,7 +158,7 @@ export const Services: React.FC = () => {
             <Link to="/contact">
               <Button size="lg" className="w-full sm:w-auto">Request a Free Quote</Button>
             </Link>
-            <a href={`tel:${CONTACT_PHONE.replace(/\s/g, '')}`}>
+            <a href={`tel:${CONTACT_PHONE_TEL}`}>
               <Button variant="secondary" size="lg" className="w-full sm:w-auto">Call {CONTACT_PHONE}</Button>
             </a>
           </div>

@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Star, CheckCircle, Shield, Clock, MapPin } from 'lucide-react';
 import { Button } from '../components/ui/Button';
-import { SERVICES, REVIEWS, HOW_IT_WORKS_STEPS } from '../constants';
+import { SERVICES, REVIEWS, HOW_IT_WORKS_STEPS, CONTACT_PHONE, CONTACT_PHONE_TEL } from '../constants';
 
 export const Home: React.FC = () => {
   return (
@@ -154,8 +154,8 @@ export const Home: React.FC = () => {
             <Link to="/contact">
               <Button size="lg" variant="primary">Get a Free Quote</Button>
             </Link>
-            <a href="tel:+61450330846">
-              <Button size="lg" variant="outline" className="border-brand-light text-brand-light hover:bg-brand-light/10">Call +61 450 330 846</Button>
+            <a href={`tel:${CONTACT_PHONE_TEL}`}>
+              <Button size="lg" variant="outline" className="border-brand-light text-brand-light hover:bg-brand-light/10">Call {CONTACT_PHONE}</Button>
             </a>
           </div>
         </div>
